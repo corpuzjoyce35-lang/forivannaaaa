@@ -1,0 +1,18 @@
+{
+  "name": "A Tiny Universe",
+  "short_name": "Tiny Universe",
+  "description": "A little universe made with love.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3e9ff",
+  "theme_color": "#f3e9ff",
+  "icons": [
+    {
+      "src": "ivanna-icon.jpeg",
+      "sizes": "540x720",
+      "type": "image/jpeg",
+      "purpose": "any"
+    }
+  ]
+}
